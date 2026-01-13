@@ -19,6 +19,8 @@ export interface Resource {
   tags: string[];
   hours?: string;
   email?: string;
+  lat?: number;
+  lng?: number;
 }
 
 export interface WizardStep {
